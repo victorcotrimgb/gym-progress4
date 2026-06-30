@@ -1,0 +1,2 @@
+Substitua no GitHub os arquivos antigos pelos arquivos deste ZIP. Aguarde o GitHub Pages atualizar.
+Novidades: salvar série por série, finalizar exercício, exportar Excel (.xls) e CSV.
