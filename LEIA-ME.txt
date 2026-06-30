@@ -1,2 +1,1 @@
-Substitua no GitHub os arquivos antigos pelos arquivos deste ZIP. Aguarde o GitHub Pages atualizar.
-Novidades: salvar série por série, finalizar exercício, exportar Excel (.xls) e CSV.
+V8: inclui progresso de sessão, duração, volume semanal por músculo, busca rápida, campo de músculo e resumo final completo. Substitua todos os arquivos no GitHub.
